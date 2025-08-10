@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Lab | Form</title>
+</head>
+<body>
+<form>
+	<fieldset>
+		<label name="fname" >Name:</label><br>
+		<input type="fname" placeholder="Sarath" required><br>
+		<label name="fname">Email:</label><br>
+		<input type="email" value="test@example.com" autofocus required><br>
+		<label name="fname">Password:</label><br>
+		<input type="password" minlength="6" required><br>
+
+		<label name="fname">Category</label><br>
+		<select id="Category" required>
+			<option>Student</option>
+			<option>Employee</option>
+			<option selected>freelancer</option>
+		</select><br>
+		<label name="date">Event date</label><br>
+		<input type="date" required><br><br>
+		<input type="radio" name="1">1 ticket
+		<input type="radio" name="2" checked>2 ticket
+		<input type="radio" name="3">3 ticket<br>
+		<input type="checkbox">Online payment<br>
+		<label for="fname">Notes:</label>
+	<br>
+	<textarea rows="5" cols="50" name="description" placeholder="Write here..."></textarea><br>
+	<input type="submit" value="Submit">
+
+
+
+	</fieldset>
+</form>
+
+</body>
+</html>
