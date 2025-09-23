@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+  <p id="demo"></p>
+
+  <script>
+    var friend = {
+      name: "John",
+      birthDate: "1999-07-05"
+    };
+
+    function getBirthdayDetails(friend) {
+      var birthDate = new Date(friend.birthDate);
+
+      var year = birthDate.getFullYear();
+      var monthNames = ["January", "February", "March", "April", "May", "June",
+                        "July", "August", "September", "October", "November", "December"];
+      var monthName = monthNames[birthDate.getMonth()];
+      var day = birthDate.getDate();
+
+      var today = new Date();
+      var age = today.getFullYear() - year;
+      var hasHadBirthdayThisYear =
+        today.getMonth() > birthDate.getMonth() ||
+        (today.getMonth() === birthDate.getMonth() && today.getDate() >= day);
+
+      if (!hasHadBirthdayThisYear) {
+        age--;
+      }
+
+          var result = friend.name + " was born on " + day + " " + monthName + ", " + year +
+                   " and is " + age + " years old.";
+      document.getElementById("demo").innerHTML = result;
+    }
+
+    getBirthdayDetails(friend);
+  </script>
+</body>
+</html>

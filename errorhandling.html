@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript Error Handling</h2>
+
+<p>This example demonstrates how to use <b>catch</b> to diplay an error.</p>
+
+<p id="demo"></p>
+<p id="demo1"></p>
+<script>
+try {
+  adddlert("Welcome Mashupstack!");
+}
+catch(err) {
+  document.getElementById("demo").innerHTML = err.message;
+  console.log(err.message)
+  console.log(err.stack)
+  console.log(err.name)
+}
+
+var num = 1;
+try {
+  num.toPrecision(140);
+}
+catch(err) {
+  document.getElementById("demo1").innerHTML = err.name;
+}
+</script>
+
+</body>
+</html>

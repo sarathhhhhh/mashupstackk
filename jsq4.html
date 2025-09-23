@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Maths Object excersice</title>
+	<script>
+		r=Math.floor(Math.random()*100);
+		console.log(r);
+		let score="75";
+		console.log(score)
+		let nscore=Number(score);
+		diff=((r>nscore)?r-nscore:nscore-r);
+		console.log(diff);
+		console.log(Math.round(Math.sqrt(nscore)));
+		console.log(Math.PI)
+		let str="50";
+		let result= str*2;
+		console.log(result);
+		console.log(typeof result);
+	</script>
+</head>
+<body>
+Generate a random whole number between 1 and 100.
+Simulate a user score as a string value (like "75").
+Convert the user score string to a number using type conversion (without using any conditionals).
+Show the difference between the random number and user score.
+Show the rounded square root of the user score.
+Show the π constant (pi) from JavaScript.
+Convert the string "50" to a number using implicit conversion and multiply it by 2.
+</body>
+</html>

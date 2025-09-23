@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2 id="demoa"></h2>
+<p id="demo1"></p>
+<h2 id="demob"></h2>
+<p id="demo2"></p>
+<h2 id="democ"></h2>
+<p id="demo3"></p>
+
+  <script>
+    var products = ["Apple", "Banana", "Orange", "Mango"];
+    var prices = [50, 20, 60, 100];
+
+    var all = "";
+    for (var i = 0; i < products.length; i++) {
+      all+= "Product: " + products[i] + " - Price: " + prices[i] + "<br>";
+    }
+    document.getElementById("demoa").innerHTML = "all:";
+    document.getElementById("demo1").innerHTML = all;
+
+    
+    var filtered = "";
+    for (var i = 0; i < products.length; i++) {
+      if (prices[i] > 50) {
+        filtered += "Product: " + products[i] + " - Price: " + prices[i] + "<br>";
+      }
+    }
+    document.getElementById("demob").innerHTML = "filtered:";
+    document.getElementById("demo2").innerHTML = filtered;
+
+  
+    products.push("Watermelon");
+    prices.push(80);
+
+    
+    var updated = "";
+    for (var i = 0; i < products.length; i++) {
+      updated += "Product: " + products[i] + " - Price: " + prices[i] + "<br>";
+    }
+    document.getElementById("democ").innerHTML = "updated:";
+    document.getElementById("demo3").innerHTML = updated;
+  </script>
+</body>
+</html>

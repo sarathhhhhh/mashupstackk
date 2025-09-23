@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Comment chk</title>
+<script>
+	let comment = "My son is 12 years old. Our flat number is 45 and contact is 9876543210.";
+
+let numberFound = /\d/.test(comment);         
+let updated = comment.replace(/\d+/g, "NUMBER");
+
+console.log("Number Found:", numberFound);
+console.log("Updated Comment:", updated);
+</script>
+</head>
+<body>
+
+</body>
+</html>
