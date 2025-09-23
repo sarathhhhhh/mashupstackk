@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let userJson = `{
+  "name": "Sarath",
+  "email": "sarath@example.com",
+  "message": "Hello, I am learning JavaScript!"
+}`;
+
+
+
+const showMessage = () => {
+  try {
+    let userObject = JSON.parse(userJson);
+
+    console.log("Message received from " + userObject.name);
+  } catch (error) {
+    console.log("Something went wrong: " + error.message);
+  }
+};
+
+showMessage();
+    </script>
+
+</head>
+<body>
+    
+</body>
+</html>
