@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Beginner JavaScript Homework</title>
+</head>
+<body>
+  <h2>Check the console for the result</h2>
+
+  <script>
+    // I am just starting JavaScript, so I will explain step by step.
+
+    // This is some JSON feedback data (as a string).
+    let feedbackJson = `{
+      "name": "John",
+      "email": "john@example.com",
+      "feedback": "Thank you for the help!"
+    }`;
+
+    // A named arrow function to check feedback
+    const checkFeedback = () => {
+      try {
+        // Convert JSON string into a JavaScript object
+        let feedbackObject = JSON.parse(feedbackJson);
+
+        // Get the feedback text
+        let text = feedbackObject.feedback;
+
+        // Make the text lowercase so we can check "thank" in any case
+        let lowerText = text.toLowerCase();
+
+        // Check if "thank" is inside the feedback
+        if (lowerText.includes("thank")) {
+          console.log("Positive feedback received");
+        } else {
+          console.log("Feedback noted");
+        }
+
+      } catch (error) {
+        // If JSON is broken or wrong, this part will run
+        console.log("Something went wrong: " + error.message);
+      }
+    };
+
+    // Run the function
+    checkFeedback();
+  </script>
+</body>
+</html>
